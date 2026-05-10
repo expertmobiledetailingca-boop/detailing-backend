@@ -1,0 +1,23 @@
+{
+  "budget": {
+    "min": 150,
+    "description": "Minimum budget for a lead to be qualified"
+  },
+  "qualifiedThreshold": 70,
+  "description": "Leads with score >= this are AUTO-QUALIFIED and get auto-responses",
+  "serviceWeights": {
+    "ceramic_coating": 100,
+    "paint_correction": 100,
+    "full_detail": 75,
+    "exterior_detail": 50,
+    "interior_detail": 50,
+    "wash": 25
+  },
+  "timelineWeights": {
+    "asap": 40,
+    "this_week": 30,
+    "this_month": 20,
+    "flexible": 10
+  },
+  "notes": "You can edit this file anytime to adjust qualification rules. Changes take effect on next lead."
+}

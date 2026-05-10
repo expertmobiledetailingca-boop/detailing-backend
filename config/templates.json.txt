@@ -1,0 +1,11 @@
+{
+"messenger": "Hi {name}! 👋 Thanks for your interest in our {service} for your {vehicle}. We're excited to help make it look amazing! A specialist will reach out within 2 hours to discuss pricing and get you booked. Questions? Reply here! - {business_name}",
+
+"emailSubject": "Your {service} Quote - {business_name}",
+
+"emailBody": "Hi {name},\n\nThank you for requesting a {service} for your {vehicle}!\n\nWe received your inquiry and a specialist will contact you within 2 hours to:\n✓ Confirm your service details\n✓ Discuss pricing (estimated range: ${budget_min} - ${budget_max})\n✓ Schedule your appointment\n✓ Answer any questions\n\nYour Timeline: {timeline}\nLocation: {location}\n\nIf you need to reach us immediately, call {phone}\n\nLooking forward to working with you!\n\nBest regards,\n{business_name}\n{phone}",
+
+"sms": "Hi {name}! Thanks for choosing {business_name}. We got your {service} request for your {vehicle}. A specialist will call you in ~2 hours to confirm. Reply STOP to opt out.",
+
+"notes": "Use {placeholders} for personalization. Available placeholders: {name}, {service}, {vehicle}, {budget_min}, {budget_max}, {timeline}, {location}, {business_name}, {phone}. Edit these templates anytime!"
+}
